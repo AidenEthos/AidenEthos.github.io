@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>張子禾 | 個人介紹</title>
+
+    <style>
+        /* 全域設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", "Microsoft JhengHei", Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* 個人介紹卡片 */
+        .profile-card {
+            background: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* 頂部漸層背景 */
+        .banner {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 38px 20px;
+        }
+
+        /* 姓名 */
+        h1 {
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        /* 個人身分 */
+        .title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        /* 主要內容 */
+        .content {
+            padding: 30px 40px 40px;
+        }
+
+        .section {
+            margin-bottom: 24px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 區塊標題 */
+        h2 {
+            font-size: 17px;
+            color: #5553a8;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* 文字內容 */
+        p {
+            color: #555;
+            font-size: 15px;
+        }
+
+        /* 專長與興趣標籤 */
+        .tag {
+            display: inline-block;
+            background-color: #eef2ff;
+            color: #4f46e5;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            margin: 4px 4px 4px 0;
+        }
+
+        /* 手機版面設定 */
+        @media (max-width: 480px) {
+            .content {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="profile-card">
+
+        <!-- 姓名與個人身分 -->
+        <header class="banner">
+            <h1>張子禾</h1>
+            <div class="title">投資人 / 學習愛好者</div>
+        </header>
+
+        <div class="content">
+
+            <!-- 自我介紹 -->
+            <section class="section">
+                <h2>關於我</h2>
+
+                <p>
+                    你好，我是張子禾，目前就讀國立中興大學創經學程。
+                    我熱衷於學習不同領域的知識，喜歡透過獨立思考
+                    與跨領域學習，形成自己的觀點與想法。
+                    我重視持續成長，希望將所學轉化為實際行動，
+                    逐步建立自己的人生事業。
+                </p>
+            </section>
+
+            <!-- 專長與興趣 -->
+            <section class="section">
+                <h2>專長與興趣</h2>
+
+                <span class="tag">政治分析</span>
+                <span class="tag">公共議題</span>
+                <span class="tag">投資研究</span>
+                <span class="tag">軍事</span>
+                <span class="tag">科技</span>
+            </section>
+
+            <!-- 未來目標 -->
+            <section class="section">
+                <h2>未來目標</h2>
+
+                <p>
+                    我的目標是成為一名全職投資人，
+                    透過持續學習、深入研究與理性分析，
+                    逐步建立自己的投資理念與決策能力，
+                    朝向長期且自主的事業發展。
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
